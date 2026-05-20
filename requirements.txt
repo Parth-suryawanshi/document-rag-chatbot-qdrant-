@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+groq
+qdrant-client
+sentence-transformers
+pypdf
+python-docx
